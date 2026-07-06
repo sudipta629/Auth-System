@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#4f46e5,#2563eb);
+        }
+
+        .card{
+            width:500px;
+            background:#ffffff;
+            padding:45px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 20px 40px rgba(0,0,0,.15);
+            animation:fadeIn .8s ease;
+        }
+
+        .icon{
+            font-size:70px;
+            margin-bottom:20px;
+        }
+
+        h1{
+            font-size:38px;
+            color:#333;
+            margin-bottom:15px;
+        }
+
+        .name{
+            color:#4f46e5;
+            font-weight:bold;
+        }
+
+        p{
+            color:#666;
+            font-size:18px;
+            line-height:1.6;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:14px 35px;
+            text-decoration:none;
+            color:#fff;
+            background:#4f46e5;
+            border-radius:10px;
+            transition:.3s;
+            font-weight:600;
+        }
+
+        .btn:hover{
+            background:#3730a3;
+        }
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+                transform:translateY(40px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <div class="icon">🎉</div>
+
+        <h1>
+            Welcome,
+            <span class="name">{{ user.name }}</span>
+        </h1>
+
+        <p>
+            You have successfully logged in to your Flask Authentication System.
+            Your account is active and ready to use.
+        </p>
+
+        <a href="/login" class="btn">
+            Logout
+        </a>
+
+    </div>
+
+</body>
+</html>
